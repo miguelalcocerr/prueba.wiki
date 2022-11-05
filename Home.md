@@ -10,3 +10,6 @@ o
 yarn install
 
 3. ejecutar npm start
+
+###Para mayor información contactame
++51 xxxxxxxxx
